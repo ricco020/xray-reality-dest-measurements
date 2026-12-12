@@ -1,0 +1,13 @@
+dest,tls13_alpn_h2_x25519,certs_in_chain,handshake_bytes_read,ocsp_stapled,ipv4_addresses,tcp_connect_ms,curl_default_ua_status,chrome_ua_status
+www.microsoft.com,pass,3,6461,yes,1,10.0,,
+www.apple.com,pass,2,3805,yes,1,14.4,,
+dl.google.com,pass,3,3871,no,4,45.3,,
+www.cloudflare.com,pass,3,2843,no,2,4.7,,
+addons.mozilla.org,pass,3,4651,no,4,6.9,,
+www.samsung.com,pass,2,4758,yes,1,7.2,,
+www.lovelive-anime.jp,pass,3,4352,yes,4,14.3,403,200
+www.amazon.com,pass,3,4841,yes,1,21.2,503,202
+www.yahoo.com,pass,2,4974,yes,2,5.6,429,302
+www.nvidia.com,pass,2,4724,yes,2,5.3,,
+gateway.icloud.com,pass,3,3600,no,7,6.4,400,400
+www.speedtest.net,pass,3,2789,no,2,15.0,,
